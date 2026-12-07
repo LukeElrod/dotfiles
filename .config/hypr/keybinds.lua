@@ -51,6 +51,15 @@ hl.bind(mainMod .. " + SHIFT + D", hl.dsp.window.move({ workspace = "+1" }))
 hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "-1" }))
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "+1" }))
 hl.bind(mainMod .. " + S", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + G", function()
+	local ws = hl.get_active_workspace()
+	if ws and ws.name == "gaming" then
+		hl.dispatch(hl.dsp.focus({ workspace = "previous" }))
+	else
+		hl.dispatch(hl.dsp.focus({ workspace = "name:gaming" }))
+	end
+end)
+
 hl.bind("ALT + Tab", hl.dsp.layout("focus right"))
 hl.bind("ALT + grave", hl.dsp.layout("focus left"))
 

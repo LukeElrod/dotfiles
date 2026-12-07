@@ -25,9 +25,11 @@ hl.window_rule({
 --fullscreen proton apps by default
 hl.window_rule({
 	match = {
-		class = [[^(steam_app_\d+|steam_app_default)$]],
+		class = [[^steam_app_.+$]],
+		title = [[negative:^(Battle\.net)?$]],
 	},
 	fullscreen = true,
+	workspace = "name:gaming",
 })
 
 hl.window_rule({
@@ -55,6 +57,7 @@ hl.workspace_rule({
 	default_name = "code",
 })
 
+hl.workspace_rule({ workspace = "name:gaming", monitor = MONITORS[1].output })
 hl.workspace_rule({ workspace = "2", monitor = MONITORS[1].output, persistent = true, default_name = "web" })
 hl.workspace_rule({ workspace = "3", monitor = MONITORS[1].output, persistent = true, default_name = "misc" })
 hl.workspace_rule({ workspace = "4", monitor = MONITORS[1].output, persistent = true, default_name = "notes" })

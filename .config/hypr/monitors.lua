@@ -2,7 +2,7 @@
 --just change this to setup your monitors
 MONITORS = {
 	{
-		output = "DP-2",
+		output = "DP-3",
 		mode = "2560x1440@144",
 		position = "0x0",
 		scale = 1,
