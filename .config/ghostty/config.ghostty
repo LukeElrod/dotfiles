@@ -1,7 +1,7 @@
 font-family = "0xProto Nerd Font Mono"
 font-size = 12
 
-theme = Gruvbox Material
+theme = Kanagawa Wave
 
 cursor-style = block
 shell-integration-features = no-cursor
