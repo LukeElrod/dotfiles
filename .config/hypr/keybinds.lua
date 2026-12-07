@@ -59,6 +59,7 @@ hl.bind(mainMod .. " + G", function()
 		hl.dispatch(hl.dsp.focus({ workspace = "name:gaming" }))
 	end
 end)
+hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("hyprpicker -a -n"))
 
 hl.bind("ALT + Tab", hl.dsp.layout("focus right"))
 hl.bind("ALT + grave", hl.dsp.layout("focus left"))
