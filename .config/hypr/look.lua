@@ -87,6 +87,7 @@ hl.config({
 	misc = {
 		force_default_wallpaper = 0,
 		disable_hyprland_logo = true,
+        on_focus_under_fullscreen = 0
 	},
 
 	render = {

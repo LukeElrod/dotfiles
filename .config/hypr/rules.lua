@@ -26,17 +26,9 @@ hl.window_rule({
 hl.window_rule({
 	match = {
 		class = [[^steam_app_.+$]],
-		title = [[negative:^(Battle\.net)?$]],
 	},
 	fullscreen = true,
 	workspace = "name:gaming",
-})
-
-hl.window_rule({
-	match = {
-		title = "Battle.net",
-	},
-	fullscreen = false,
 })
 
 --workspaces
