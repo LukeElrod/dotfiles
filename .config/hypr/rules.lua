@@ -29,6 +29,7 @@ hl.window_rule({
 	},
 	fullscreen = true,
 	workspace = "name:gaming",
+	suppress_event = "fullscreen maximize",
 })
 
 --workspaces
