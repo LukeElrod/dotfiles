@@ -60,22 +60,8 @@ hl.bind(mainMod .. " + G", function()
 end)
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("hyprpicker -a -n"))
 
-local was_fullscreen = {}
-local function focus_keep_fullscreen(dir)
-	return function()
-		local w = hl.get_active_window()
-		if w then
-			was_fullscreen[w.address] = (w.fullscreen and w.fullscreen > 0) or nil
-		end
-		hl.dispatch(hl.dsp.layout("focus " .. dir))
-		local n = hl.get_active_window()
-		if n and was_fullscreen[n.address] and (not n.fullscreen or n.fullscreen == 0) then
-			hl.dispatch(hl.dsp.window.fullscreen())
-		end
-	end
-end
-hl.bind("ALT + Tab", focus_keep_fullscreen("right"))
-hl.bind("ALT + grave", focus_keep_fullscreen("left"))
+hl.bind("ALT + Tab", hl.dsp.layout("focus right"))
+hl.bind("ALT + grave", hl.dsp.layout("focus left"))
 
 on_double_tap(mainMod, "SUPER_L", function()
 	hl.dispatch(hl.dsp.layout("colresize +conf"))
