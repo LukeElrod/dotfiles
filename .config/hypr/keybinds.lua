@@ -111,3 +111,7 @@ hl.bind("XF86Tools", hl.dsp.exec_cmd("spotify-launcher"))
 hl.bind("XF86Calculator", hl.dsp.exec_cmd("gnome-calculator"))
 hl.bind("XF86Mail", hl.dsp.exec_cmd("discord"))
 hl.bind("XF86HomePage", hl.dsp.exec_cmd("steam"))
+
+--passthroughs
+hl.bind("KP_Subtract", hl.dsp.global("discord:discord-toggle-mute"))
+hl.bind("KP_Multiply", hl.dsp.global("discord:discord-toggle-deafen"))
