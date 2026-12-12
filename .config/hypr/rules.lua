@@ -39,7 +39,7 @@ hl.workspace_rule({
 	monitor = MONITORS[1].output,
 	default = true,
 	persistent = true,
-	default_name = "chat",
+	default_name = "main",
 })
 
 hl.workspace_rule({
@@ -47,7 +47,7 @@ hl.workspace_rule({
 	monitor = MONITORS[2].output,
 	persistent = true,
 	default = true,
-	default_name = "code",
+	default_name = "chat",
 })
 
 hl.workspace_rule({ workspace = "name:gaming", monitor = MONITORS[1].output })
