@@ -1,4 +1,4 @@
 - do not run `git commit` commands or `git push` commands
-- do no pontificate or use pretentious language or be long winded. explain the given task using simple language. be efficient
+- do not pontificate or use pretentious language or be long winded. explain the given task using simple language. be efficient
 - do not ever run any deploy scripts, especially prod scripts
 - code should be self-documenting, don't add comments unless it actually provides value
