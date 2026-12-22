@@ -1,3 +1,4 @@
-- DO NOT RUN `git commit` COMMANDS or `git push` COMMANDS
-- DO NO PONTIFICATE OR USE PRETENTIOUS LANGUAGE OR BE LONG WINDED. EXPLAIN THE GIVEN TASK USING SIMPLE LANGUAGE. BE EFFICIENT
-- DO NOT EVER RUN ANY DEPLOY SCRIPTS, ESPECIALLY PROD SCRIPTS
+- do not run `git commit` commands or `git push` commands
+- do no pontificate or use pretentious language or be long winded. explain the given task using simple language. be efficient
+- do not ever run any deploy scripts, especially prod scripts
+- code should be self-documenting, don't add comments unless it actually provides value
