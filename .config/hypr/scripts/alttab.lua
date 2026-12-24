@@ -65,9 +65,27 @@ end
 
 function M.close()
 	if openedByAltTab then
-		hl.plugin.scrolloverview.overview("off")
+		local action = hl.plugin.scrolloverview.overview("off")
+		if type(action) == "function" then
+			action()
+		end
 		openedByAltTab = false
 	end
 end
+
+local ALT_L_KEYCODE = 64
+local ALT_R_KEYCODE = 108
+
+hl.on("input.keyboard.key", function(keycode, _, state)
+	if not openedByAltTab or state ~= 0 then
+		return
+	end
+
+	local altLDown = keycode ~= ALT_L_KEYCODE and hl.is_key_down("Alt_L")
+	local altRDown = keycode ~= ALT_R_KEYCODE and hl.is_key_down("Alt_R")
+	if not (altLDown or altRDown) then
+		M.close()
+	end
+end)
 
 return M
