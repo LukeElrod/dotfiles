@@ -32,6 +32,14 @@ hl.window_rule({
 	suppress_event = "fullscreen maximize",
 })
 
+hl.window_rule({
+	name = "swash-float",
+	match = {
+		class = [[^dev\.lemmy\.swash$]],
+	},
+	float = true,
+})
+
 --workspaces
 
 hl.workspace_rule({
