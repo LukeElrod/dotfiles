@@ -5,7 +5,7 @@ if hl.plugin.scrolloverview then
 				gesture_distance = 300,
 				scale = 0.5,
 				workspace_gap = 100,
-				layout = "vertical",
+				layout = "horizontal",
 				wallpaper = 2,
 				wallpaper_layer = "auto",
 				blur = true,
